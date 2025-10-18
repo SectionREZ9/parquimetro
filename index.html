@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/reset.css">
+    <link rel="stylesheet" href="/styles.css">
+    <title>PARQUIMETRO</title>
+</head>
+<body>
+    <div class="container">
+        <h1>PARQUIMETRO</h1>
+        <p>Calculadora de Tempo e Valor!</p>
+        <h2>Insira o valor referente ao tempo desejado!</h2>
+        <label>Valor pago (R$):</label>
+        <input type="number" id="valorInput" placeholder="Ex: 1,75">
+        <button id="calcularBtn">🕐 Calcular Tempo</button>
+        
+        <div id="resultado"  style="display: none;">
+            <h3>📋 Resultado:</h3>
+            <p id="tempoResult"></p>
+            <p id="trocoResult"></p>
+            <p id="validadeResult"></p>
+        </div>
+
+        <div id="erro" style="display: none;">
+            <p id="mensagemErro" style ="color: red;"></p>
+        </div>
+    </div>
+
+    <div>
+        <h3>💵 Tabela de Preços</h3>
+        <p><strong>R$1,00</strong> = 30 minutos</p>
+        <p><strong>R$1,75</strong> = 60 minutos</p>
+        <p><strong>R$3,00</strong> = 120 minutos (tempo maximo)</p>
+    </div>
+    <footer><p>Desenvolvido por Arthur Santiago</p></footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
